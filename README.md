@@ -4,7 +4,7 @@ Tell me a joke.
 <!-- START -->
 
 **Dagens skämt:**
-> What did the Red light say to the Green light? Don't look at me I'm changing!
+> A termite walks into a bar and asks âIs the bar tender here?â
 
 <!-- END -->
 
