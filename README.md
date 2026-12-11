@@ -4,7 +4,7 @@ Tell me a joke.
 <!-- START -->
 
 **Dagens skämt:**
-> Which side of the chicken has more feathers? The outside.
+> When does a joke become a dad joke? When it becomes apparent.
 
 <!-- END -->
 
