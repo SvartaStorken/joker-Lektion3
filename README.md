@@ -4,7 +4,7 @@ Tell me a joke.
 <!-- START -->
 
 **Dagens skämt:**
-> When does a joke become a dad joke? When it becomes apparent.
+> Just read a few facts about frogs. They were ribbiting.
 
 <!-- END -->
 
