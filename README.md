@@ -4,7 +4,8 @@ Tell me a joke.
 <!-- START -->
 
 **Dagens skämt:**
-> How does a scientist freshen their breath? With experi-mints!
+> What do you do when you see a space man?
+Park your car, man.
 
 <!-- END -->
 
