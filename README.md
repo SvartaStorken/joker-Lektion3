@@ -4,7 +4,7 @@ Tell me a joke.
 <!-- START -->
 
 **Dagens skämt:**
-> I boiled a funny bone last night and had a laughing stock
+> I made a belt out of watches once... It was a waist of time.
 
 <!-- END -->
 
