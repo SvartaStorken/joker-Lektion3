@@ -4,7 +4,7 @@ Tell me a joke.
 <!-- START -->
 
 **Dagens skämt:**
-> How do you make holy water? You boil the hell out of it.
+> My first time using an elevator was an uplifting experience. The second time let me down.
 
 <!-- END -->
 
