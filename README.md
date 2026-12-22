@@ -4,7 +4,7 @@ Tell me a joke.
 <!-- START -->
 
 **Dagens skämt:**
-> Why do cows wear bells? Because their horns don't work.
+> I was in an 80's band called the prevention. We were better than the cure.
 
 <!-- END -->
 
