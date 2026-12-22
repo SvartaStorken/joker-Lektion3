@@ -4,7 +4,7 @@ Tell me a joke.
 <!-- START -->
 
 **Dagens skämt:**
-> How many apples grow on a tree? All of them!
+> It's difficult to say what my wife does, she sells sea shells by the sea shore.
 
 <!-- END -->
 
