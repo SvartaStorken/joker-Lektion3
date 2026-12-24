@@ -4,7 +4,7 @@ Tell me a joke.
 <!-- START -->
 
 **Dagens skämt:**
-> What did Michael Jackson name his denim store?    Billy Jeans!
+> What do you get when you cross a rabbit with a water hose? Hare spray.
 
 <!-- END -->
 
