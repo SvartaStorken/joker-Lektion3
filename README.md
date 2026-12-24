@@ -4,7 +4,7 @@ Tell me a joke.
 <!-- START -->
 
 **Dagens skämt:**
-> Which side of the chicken has more feathers? The outside.
+> What did Michael Jackson name his denim store?    Billy Jeans!
 
 <!-- END -->
 
