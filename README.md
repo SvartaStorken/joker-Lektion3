@@ -4,7 +4,7 @@ Tell me a joke.
 <!-- START -->
 
 **Dagens skämt:**
-> Did you hear about the guy who invented Lifesavers? They say he made a mint.
+> Dad, can you put my shoes on? I don't think they'll fit me.
 
 <!-- END -->
 
