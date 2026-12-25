@@ -4,7 +4,7 @@ Tell me a joke.
 <!-- START -->
 
 **Dagens skämt:**
-> What did one wall say to the other wall? I'll meet you at the corner!
+> Have you ever heard of a music group called Cellophane? They mostly wrap.
 
 <!-- END -->
 
