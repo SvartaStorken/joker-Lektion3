@@ -4,7 +4,7 @@ Tell me a joke.
 <!-- START -->
 
 **Dagens skämt:**
-> What did the mountain climber name his son? Cliff.
+> I couldn't get a reservation at the library. They were completely booked.
 
 <!-- END -->
 
