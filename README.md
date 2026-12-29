@@ -4,7 +4,7 @@ Tell me a joke.
 <!-- START -->
 
 **Dagens skämt:**
-> How come the stadium got hot after the game? Because all of the fans left.
+> What's the best thing about elevator jokes? They work on so many levels.
 
 <!-- END -->
 
