@@ -4,7 +4,7 @@ Tell me a joke.
 <!-- START -->
 
 **Dagens skämt:**
-> Guy told me today he did not know what cloning is. I told him, "that makes 2 of us."
+> Can I watch the TV? Dad: Yes, but donât turn it on.
 
 <!-- END -->
 
