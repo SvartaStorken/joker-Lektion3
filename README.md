@@ -4,7 +4,7 @@ Tell me a joke.
 <!-- START -->
 
 **Dagens skämt:**
-> What did the dog say to the two trees? Bark bark.
+> I don't trust sushi, there's something fishy about it.
 
 <!-- END -->
 
